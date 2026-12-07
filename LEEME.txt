@@ -1,0 +1,21 @@
+LA VUELTA ROLEPLAY — SITIO WEB
+
+Archivos:
+- index.html: página principal responsive.
+- assets/logo-lavuelta.webp: logo que proporcionaste.
+
+Cómo abrir:
+1. Extrae el ZIP.
+2. Mantén la carpeta assets junto a index.html.
+3. Abre index.html en tu navegador.
+
+Para publicar:
+Sube index.html y la carpeta assets a la carpeta pública de tu hosting (por ejemplo public_html).
+El botón de Discord ya apunta a: https://discord.gg/FW7rHaAK9
+
+Nota:
+Los apartados de características y normas están redactados como presentación general. Añade los datos oficiales del servidor (IP, plataforma, horarios, sistemas y reglas exactas) cuando estén confirmados.
+
+Bot de Discord:
+https://discord.com/oauth2/authorize?client_id=1574501367567880202
+La página incluye botones para invitar el bot a un servidor de Discord.
